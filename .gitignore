@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+docs/original_notes/
+
+# Runtime outputs and large local assets
+checkpoints/
+inference_results/
+landsat_data/
+landsant_data/
+cropped_images/
+sample_data/*.tif
+sample_data/*.tiff
+sample_data/*.TIF
+*.ckpt*
+*.tif
+*.tiff
+*.TIF
+*.tfw
+*.enp
+*.zip
